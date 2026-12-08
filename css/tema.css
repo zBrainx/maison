@@ -1,0 +1,194 @@
+/* =====================================================================
+   VÉSPERA Atelier · Dark Botanical Couture (capa de tema)
+   Plum #17131C · Vino #422334 · Marfil #EAE0D5 · Cobre #C9A978 · Oliva #A5A77B
+   ===================================================================== */
+:root {
+  --boton-bg: var(--cobre);
+  --boton-tx: #17131C;
+  --boton-hover: #d8bf93;
+  --ruido: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .92  0 0 0 0 .88  0 0 0 0 .84  0 0 0 .5 0'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='.07'/></svg>");
+}
+/* «Papel»: superficies marfil con tinta plum (modales, resumen del Atelier). Se re-definen los tokens. */
+.modal, .atelier-preview {
+  --texto: #17131C; --suave: #4d404a; --cobre: #7a5c28; --oliva: #4b5030; --error: #8c1c13;
+  --linea: rgba(66, 35, 52, .28); --linea-fuerte: rgba(66, 35, 52, .55);
+  --superficie: #f1e9df; --superficie-2: #e2d6c8;
+  --boton-bg: #422334; --boton-tx: #EAE0D5; --boton-hover: #5a2f47;
+}
+
+body { background-color: var(--fondo); color: var(--texto); }
+::selection { background: var(--vino); color: var(--marfil); }
+.panel {
+  background-image: radial-gradient(ellipse at 92% -8%, rgba(66, 35, 52, .5), transparent 52%), var(--ruido);
+  background-color: var(--fondo);
+}
+:focus-visible { outline: 2px solid var(--cobre); outline-offset: 3px; box-shadow: none; }
+.modal :focus-visible, .atelier-preview :focus-visible { outline-color: #422334; }
+.saltar { background: var(--cobre); color: #17131C; }
+
+/* Tipografía editorial */
+h1, h2, h3 { font-weight: 500; letter-spacing: .01em; }
+h1 { font-size: clamp(2.3rem, 4.6vw, 3.9rem); line-height: 1.02; font-weight: 400; }
+h1::after {
+  content: ""; display: block; width: 13rem; height: 1.6rem; margin-top: .6rem;
+  background: url("../recursos/ornamentos/rama.svg") left center / contain no-repeat;
+}
+h2 { font-size: clamp(1.6rem, 2.4vw, 2.1rem); }
+.panel h2:not(.solo-lectores) { padding-bottom: .35rem; border-bottom: 1px solid var(--linea); margin-bottom: 1rem; }
+.ruta { color: var(--cobre); text-transform: uppercase; letter-spacing: .22em; font-size: .72rem; }
+p { color: var(--texto); }
+.nota, .campo-ayuda, .conteo, .tarjeta-meta, .firma, .razones, .fuente, .boceto figcaption { color: var(--suave); }
+
+/* Encabezado y menú */
+.encabezado { background: var(--fondo-profundo); color: var(--texto); border-bottom: 1px solid var(--linea-fuerte); padding: .85rem 1.5rem; }
+.marca-nombre { font-size: 1.55rem; font-weight: 500; text-transform: uppercase; letter-spacing: .34em; }
+.marca-contexto { color: var(--cobre); font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; }
+.menu-lateral { background: var(--fondo-profundo); border-right: 1px solid var(--linea); padding: 1.4rem .9rem; }
+.menu-grupo h2 { font-family: var(--fuente-titulo); font-style: italic; font-weight: 400; font-size: 1.15rem; letter-spacing: .04em; color: var(--cobre);
+  padding-bottom: .3rem; border-bottom: 1px solid var(--linea); margin: 0 .25rem .5rem; text-transform: none; }
+.menu-item { color: var(--texto); font-size: .9rem; letter-spacing: .08em; text-transform: uppercase; padding: .6rem .75rem; border-left: 1px solid transparent; }
+.menu-item:hover { background: transparent; color: var(--cobre); border-left-color: var(--cobre); }
+.menu-item[aria-current="page"] { background: var(--vino); color: var(--marfil); border-left: 2px solid var(--cobre); }
+.menu-nota { color: var(--suave); }
+.aviso-backstage { background: var(--vino); color: var(--marfil); border-bottom: 1px solid var(--linea-fuerte); }
+.barra-estado { background: var(--fondo-profundo); color: var(--suave); border-top: 1px solid var(--linea); font-size: .78rem; letter-spacing: .04em; }
+.anuncio { background: var(--vino); color: var(--marfil); border-left: 2px solid var(--cobre); box-shadow: 0 8px 24px rgba(0,0,0,.45); }
+
+/* Botones */
+.btn { background: var(--boton-bg); color: var(--boton-tx); border: 1px solid var(--boton-bg); border-radius: 0;
+  font-size: .82rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 500; }
+.btn:hover { background: var(--boton-hover); border-color: var(--boton-hover); }
+.btn-contorno, .btn-secundario { background: transparent; color: var(--texto); border: 1px solid var(--linea-fuerte); }
+.btn-contorno:hover, .btn-secundario:hover { background: var(--vino); border-color: var(--cobre); color: var(--marfil); }
+.modal .btn-secundario:hover { color: var(--marfil); }
+.btn-secundario[aria-pressed="true"] { background: var(--vino); border-color: var(--cobre); color: var(--marfil); }
+.btn-peligro { background: #7d2a2a; border-color: #7d2a2a; color: #fff; }
+.btn-peligro:hover { background: #8f3333; border-color: #8f3333; }
+.btn-peligro-sec { color: var(--error); border-color: var(--error); background: transparent; }
+.btn-favoritos span { color: var(--cobre); }
+
+/* Formularios: campos marfil sobre fondos oscuros */
+.campo label, .grupo-casillas legend { letter-spacing: .06em; font-size: .78rem; text-transform: uppercase; color: var(--suave); }
+.campo input, .campo select, .form-rejilla textarea, .perfil-selector select {
+  background: var(--marfil); color: #17131C; border: 1px solid var(--cobre); border-radius: 0;
+}
+.modal .campo input, .modal .campo select { background: #fff9f2; }
+.campo input[aria-invalid="true"], .form-rejilla [aria-invalid="true"], select[aria-invalid="true"] { border: 2px solid #b3261e; }
+.campo-error { color: var(--error); }
+.req { color: var(--cobre); }
+input[type="checkbox"], input[type="radio"], progress { accent-color: var(--cobre); }
+.filtros { background: var(--superficie); border: 1px solid var(--linea); }
+.form-admin { background: var(--superficie); border: 1px solid var(--linea); border-top: 1px solid var(--cobre); box-shadow: 0 0 0 6px rgba(201,169,120,.05); }
+.form-cabecera h3 { font-size: 1.7rem; }
+.modo-edicion { background: var(--vino); color: var(--marfil); border: 1px solid var(--linea-fuerte); }
+.form-resumen, .panel-mensaje-error { background: rgba(125, 42, 42, .28); border-left: 3px solid var(--error); color: var(--texto); }
+.panel-mensaje-exito { background: rgba(165, 167, 123, .14); border-left: 3px solid var(--oliva); color: var(--texto); }
+.aviso { background: var(--superficie); border-left: 3px solid var(--cobre); }
+.aviso-error { border-left-color: var(--error); }
+.aviso-atelier, .aviso-simulacion { background: var(--superficie-2); border-left: 3px solid var(--cobre); color: var(--texto); }
+.estado-datos { background: var(--superficie); border-left: 3px solid var(--cobre); }
+
+/* Tablas */
+.tabla-contenedor { background: var(--superficie); border: 1px solid var(--linea); }
+.tabla th { background: var(--vino); color: var(--marfil); font-size: .74rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 500; }
+.tabla tr:hover td { background: rgba(201,169,120,.06); }
+
+/* Modales: papel marfil con tinta plum */
+.modal { background: #EAE0D5; color: #17131C; border: 1px solid #422334; border-top: 1px solid #422334; border-radius: 0; box-shadow: 0 0 0 6px rgba(201,169,120,.35), 0 30px 80px rgba(0,0,0,.7); }
+.modal::backdrop { background: rgba(10, 7, 14, .78); }
+.modal p { color: #17131C; }
+
+/* Tarjetas editoriales (sin caja): imagen enmarcada con filete desplazado */
+.rejilla { grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr)); gap: 2.75rem 2rem; padding: .5rem; }
+.tarjeta { background: transparent; border: 0; }
+.tarjeta-img { margin: 0 .6rem .6rem 0; background: var(--superficie); outline: 1px solid var(--linea-fuerte); outline-offset: 7px; }
+.tarjeta-img img { filter: saturate(.92) contrast(1.02); }
+.tarjeta-cuerpo { padding: 1rem .1rem 0; }
+.tarjeta-codigo { color: var(--cobre); letter-spacing: .24em; font-size: .7rem; }
+.tarjeta-titulo { font-size: 1.65rem; font-weight: 500; letter-spacing: .03em; }
+.tarjeta-precio { color: var(--suave); font-size: .9rem; }
+.tarjeta-precio strong { font-family: var(--fuente-titulo); font-size: 1.3rem; color: var(--texto); font-weight: 500; }
+.tarjeta-acciones { border-top: 1px solid var(--linea); margin-top: .8rem; }
+.tarjeta-acciones .btn { padding: .4rem .6rem; font-size: .72rem; }
+@media (min-width: 900px) {
+  .rejilla > :nth-child(3n+2) { margin-top: 2.6rem; }
+  .rejilla > :nth-child(3n) { margin-top: 1.1rem; }
+}
+.vacio { background: var(--superficie); border: 1px solid var(--linea); outline: 1px solid var(--linea); outline-offset: 5px; }
+.contexto-recibido { background: var(--superficie); border-left: 2px solid var(--cobre); }
+
+/* Accesos de división, indicadores y listas: filetes finos en lugar de cajas */
+.acceso { background: transparent; border: 0; border-top: 1px solid var(--cobre); padding: 1.1rem .2rem 1rem; transition: padding .25s; }
+.acceso strong { font-size: 1.9rem; font-weight: 400; }
+.acceso span { color: var(--suave); }
+.acceso:hover { background: transparent; padding-left: .8rem; color: var(--cobre); }
+.acceso:hover strong { color: var(--cobre); }
+.indicadores > div { background: transparent; border: 0; border-left: 1px solid var(--cobre); padding: .2rem 1.5rem; }
+.indicadores dd { font-size: 3rem; font-weight: 400; color: var(--cobre); }
+.indicadores dt { color: var(--suave); text-transform: uppercase; letter-spacing: .16em; font-size: .72rem; }
+.tarjeta-lista { background: var(--superficie); border: 1px solid var(--linea); border-top: 1px solid var(--cobre); }
+.calendario li { background: var(--superficie); border: 1px solid var(--linea); border-left: 2px solid var(--linea); }
+.calendario li:has(.proximo) { border-left-color: var(--cobre); }
+.estado-evento { color: var(--suave); text-transform: uppercase; letter-spacing: .12em; }
+.estado-evento.proximo, .look, .detalles dt, .opcion-precio { color: var(--cobre); }
+
+/* La Maison: composición asimétrica */
+.hero { background: var(--superficie); border: 0; outline: 1px solid var(--linea-fuerte); outline-offset: 10px; margin: 10px 10px 1.5rem 10px; }
+.hero img { filter: saturate(.9); }
+.maison-texto p:first-child::first-letter { font-family: var(--fuente-titulo); font-size: 4.2rem; float: left; line-height: .8; padding: .35rem .6rem 0 0; color: var(--cobre); }
+.firma { color: var(--cobre); font-style: italic; font-family: var(--fuente-titulo); font-size: 1.2rem; }
+@media (min-width: 1000px) {
+  .maison { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 2rem; align-items: start; }
+  .maison > .hero { grid-column: 1 / 9; grid-row: 1 / span 3; }
+  .maison > .ruta { grid-column: 9 / 13; grid-row: 1; align-self: end; margin: 0; }
+  .maison > h1 { grid-column: 9 / 13; grid-row: 2; font-size: clamp(2.6rem, 4.2vw, 4.2rem); align-self: start; }
+  .maison > .maison-texto { grid-column: 9 / 13; grid-row: 3; }
+  .maison > section { grid-column: 1 / -1; }
+  .maison .hero img { height: 31rem; }
+  .maison > .hero { max-height: none; }
+}
+
+/* Ficha y galería */
+.ficha-principal, .detalle-imagen { background: var(--superficie); border: 0; outline: 1px solid var(--linea-fuerte); outline-offset: 8px; margin: 8px; }
+.detalle-imagen { margin: 12px 12px 12px 8px; }
+.miniatura { background: var(--superficie); border: 1px solid var(--linea); }
+.miniatura[aria-pressed="true"] { border-color: var(--cobre); }
+.ficha-precio { font-family: var(--fuente-titulo); font-size: 1.7rem; color: var(--texto); }
+.ficha-grid { gap: 3rem; }
+
+/* Atelier */
+.atelier-banner, .grupo-opciones { background: var(--superficie); border: 1px solid var(--linea); border-left: 2px solid var(--cobre); }
+.grupo-opciones { border-left: 1px solid var(--linea); }
+.paso-boton { background: transparent; border: 1px solid var(--linea); color: var(--texto); border-radius: 0; font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; }
+.paso-boton.inactivo { color: var(--suave); background: transparent; border-style: dashed; }
+.paso-boton[aria-current="step"] { background: var(--vino); color: var(--marfil); border-color: var(--cobre); }
+.opcion { border: 1px solid var(--linea); }
+.opcion:hover { background: var(--superficie-2); }
+.opcion:has(input:checked) { border-color: var(--cobre); background: var(--vino); color: var(--marfil); }
+.opcion:has(input:checked) .opcion-precio { color: var(--cobre); }
+.muestra { border: 1px solid var(--linea-fuerte); }
+.atelier-preview { background: #EAE0D5; color: #17131C; border: 1px solid #422334; border-top: 1px solid #422334; outline: 1px solid rgba(201,169,120,.6); outline-offset: 6px; }
+.atelier-preview p, .atelier-preview th, .atelier-preview td { color: #17131C; }
+.boceto-svg { background: #17131C; border: 1px solid #422334; }
+.total, .total-resumen { color: var(--cobre); }
+.conversion { background: var(--superficie); border: 1px solid var(--linea); border-top: 1px solid var(--cobre); }
+.conv-resultado.es-respaldo { border-left-color: var(--cobre); }
+.cargando { color: var(--suave); }
+.cargando::before { border-color: var(--linea); border-top-color: var(--cobre); }
+
+/* Mi Maison */
+.pestanas { border-bottom: 1px solid var(--linea); }
+.pestana { color: var(--suave); text-transform: uppercase; letter-spacing: .12em; font-size: .78rem; border-radius: 0; }
+.pestana:hover { color: var(--cobre); }
+.pestana.activa { background: transparent; border: 0; border-bottom: 2px solid var(--cobre); color: var(--texto); margin-bottom: -1px; }
+.estado-cancelada { color: var(--error); }
+.estado-confirmada, .estado-realizada { color: var(--oliva); }
+.linea-tiempo li.hecha::before { color: var(--oliva); }
+.linea-tiempo li.pendiente { color: var(--suave); }
+
+@media (max-width: 820px) {
+  .marca-nombre { font-size: 1.1rem; letter-spacing: .22em; }
+  .rejilla { gap: 2.25rem 1.25rem; }
+  .hero { margin: 8px 8px 1.8rem; }
+}
+@media (prefers-reduced-motion: reduce) { .acceso { transition: none; } .tarjeta-img img { transition: none; } }

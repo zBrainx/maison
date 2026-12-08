@@ -1,0 +1,54 @@
+html, body { height: 100%; }
+body { overflow: hidden; }
+
+.app { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto; height: 100vh; height: 100dvh; }
+
+.encabezado {
+  display: flex; align-items: center; gap: 1rem;
+  background: var(--texto); color: var(--marfil);
+  padding: .65rem 1.25rem; border-bottom: 2px solid var(--cobre);
+  flex-wrap: wrap; min-width: 0;
+}
+.marca { display: flex; flex-direction: column; margin-right: auto; line-height: 1.15; }
+.marca-nombre { font-family: var(--fuente-titulo); font-size: 1.5rem; font-weight: 600; }
+.marca-contexto { font-size: .85rem; color: var(--cobre); }
+.btn-menu { display: none; }
+
+.cuerpo { position: relative; display: grid; grid-template-columns: 17rem minmax(0, 1fr); min-height: 0; }
+
+.menu-lateral {
+  background: var(--superficie-2); border-right: 1px solid var(--linea);
+  overflow-y: auto; padding: 1rem .75rem;
+}
+.menu-grupo { margin-bottom: 1.1rem; }
+.menu-grupo h2 {
+  font-family: var(--fuente-ui); font-size: .8rem; font-weight: 600;
+  color: var(--cobre); letter-spacing: .06em; margin: 0 0 .35rem .5rem;
+}
+.menu-lista { list-style: none; margin: 0; padding: 0; }
+.menu-item {
+  display: block; width: 100%; text-align: left; font: inherit; cursor: pointer;
+  padding: .55rem .75rem; margin-bottom: 2px;
+  background: transparent; color: var(--texto);
+  border: 0; border-left: 3px solid transparent; border-radius: 2px;
+}
+.menu-item:hover { background: rgba(182, 154, 96, .22); }
+.menu-item[aria-current="page"] { background: var(--texto); color: var(--marfil); border-left-color: var(--cobre); }
+.menu-nota { font-size: .88rem; color: var(--suave); margin: 0 .5rem 1rem; }
+
+.zona-principal { display: flex; flex-direction: column; min-height: 0; min-width: 0; }
+.aviso-backstage {
+  margin: 0; max-width: none; padding: .5rem 1.5rem;
+  background: var(--texto); color: var(--marfil); font-size: .9rem; border-bottom: 2px solid var(--cobre);
+}
+.aviso-backstage[hidden] { display: none; }
+.panel { flex: 1; min-height: 0; overflow-y: auto; padding: 1.5rem clamp(1rem, 3vw, 2.5rem) 2rem; }
+
+.barra-estado {
+  display: flex; justify-content: space-between; gap: 1rem;
+  background: var(--texto); color: var(--marfil); font-size: .85rem; padding: .4rem 1.25rem;
+}
+
+body[data-modo="backstage"] #btn-backstage { display: none; }
+
+body[data-modo="backstage"] #btn-favoritos { display: none; }

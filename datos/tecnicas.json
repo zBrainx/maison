@@ -1,0 +1,104 @@
+[
+  {
+    "id": "TEC-001",
+    "titulo": "Bordado a mano",
+    "categoria": "Ornamentación",
+    "descripcion": "Motivos metálicos y de cuentas que se bordan pieza por pieza sobre tul o seda.",
+    "imagen": "recursos/imagenes/tecnicas/TEC-001.svg",
+    "etapas": [
+      "Diseño del motivo",
+      "Trazo sobre el tejido",
+      "Bordado con hilo y cuentas",
+      "Fijación y limpieza"
+    ],
+    "disenoIds": [
+      "HC-006",
+      "XV-003"
+    ]
+  },
+  {
+    "id": "TEC-002",
+    "titulo": "Patronaje",
+    "categoria": "Estructura",
+    "descripcion": "El patrón es el plano de la prenda: define caída, comodidad y proporciones.",
+    "imagen": "recursos/imagenes/tecnicas/TEC-002.svg",
+    "etapas": [
+      "Toma de medidas",
+      "Trazo del patrón",
+      "Prueba en tela de ensayo",
+      "Ajuste final"
+    ],
+    "disenoIds": [
+      "HC-004",
+      "HC-008"
+    ]
+  },
+  {
+    "id": "TEC-003",
+    "titulo": "Drapeado",
+    "categoria": "Estructura",
+    "descripcion": "Modelar la tela directamente sobre el maniquí para obtener pliegues fluidos.",
+    "imagen": "recursos/imagenes/tecnicas/TEC-003.svg",
+    "etapas": [
+      "Elección de la tela",
+      "Montaje sobre maniquí",
+      "Fijación de pliegues",
+      "Costura invisible"
+    ],
+    "disenoIds": [
+      "HC-002",
+      "HC-003"
+    ]
+  },
+  {
+    "id": "TEC-004",
+    "titulo": "Encaje",
+    "categoria": "Materiales",
+    "descripcion": "Selección y colocación de encaje para respetar el dibujo en cada costura.",
+    "imagen": "recursos/imagenes/tecnicas/TEC-004.svg",
+    "etapas": [
+      "Selección del encaje",
+      "Corte siguiendo el motivo",
+      "Unión de piezas",
+      "Aplicación sobre forro"
+    ],
+    "disenoIds": [
+      "BR-001",
+      "BR-007"
+    ]
+  },
+  {
+    "id": "TEC-005",
+    "titulo": "Aplicaciones",
+    "categoria": "Ornamentación",
+    "descripcion": "Flores, hojas y detalles que se cosen a mano sobre la falda o el corpiño.",
+    "imagen": "recursos/imagenes/tecnicas/TEC-005.svg",
+    "etapas": [
+      "Diseño de la composición",
+      "Preparación de piezas",
+      "Cosido a mano",
+      "Revisión de volumen"
+    ],
+    "disenoIds": [
+      "XV-001",
+      "XV-008"
+    ]
+  },
+  {
+    "id": "TEC-006",
+    "titulo": "Confección a medida",
+    "categoria": "Confección",
+    "descripcion": "Cada prenda se corta y se ajusta sobre las medidas de quien la usará.",
+    "imagen": "recursos/imagenes/tecnicas/TEC-006.svg",
+    "etapas": [
+      "Entrevista y medidas",
+      "Primera prueba",
+      "Ajustes",
+      "Prueba final"
+    ],
+    "disenoIds": [
+      "BR-005",
+      "XV-005"
+    ]
+  }
+]

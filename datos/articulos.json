@@ -1,0 +1,68 @@
+[
+  {
+    "id": "ART-001",
+    "titulo": "Tendencias de gala: el regreso del color profundo",
+    "autor": "Redacción VÉSPERA Atelier",
+    "fecha": "2026-09-12",
+    "categoria": "Tendencias",
+    "resumen": "Borgoña, esmeralda y azul royal ganan terreno frente al negro de siempre.",
+    "cuerpo": "Las pasarelas de la temporada apuestan por colores intensos que se leen bien con luz artificial. En nuestro atelier lo vemos en los pedidos: cada vez más clientas piden tonos joya en satén y seda.\n\nLa clave es el contraste: una tela con brillo, una silueta limpia y un solo detalle bordado.",
+    "imagen": "recursos/imagenes/articulos/ART-001.svg",
+    "fuente": ""
+  },
+  {
+    "id": "ART-002",
+    "titulo": "Breve historia del vestido de novia blanco",
+    "autor": "Lucía Ferrer",
+    "fecha": "2026-08-02",
+    "categoria": "Historia",
+    "resumen": "Del color de la ocasión a símbolo nupcial: cómo cambió una costumbre.",
+    "cuerpo": "Durante siglos las novias se casaron con su mejor vestido, del color que fuera. El blanco se popularizó en el siglo XIX y, con él, la idea de un vestido pensado para un solo día.\n\nHoy el marfil y el champagne conviven con el blanco, y cada vez más novias eligen piezas que podrán reutilizar.",
+    "imagen": "recursos/imagenes/articulos/ART-002.svg",
+    "fuente": ""
+  },
+  {
+    "id": "ART-003",
+    "titulo": "El oficio detrás del patronaje",
+    "autor": "Isabel Rivas",
+    "fecha": "2026-07-15",
+    "categoria": "Diseñadores",
+    "resumen": "Por qué un buen patrón importa más que el adorno.",
+    "cuerpo": "Un vestido puede llevar cristales y bordados, pero si el patrón no está bien trazado no se verá bien. El patronaje es el trabajo que nadie ve y que define la caída de la prenda.\n\nEn VÉSPERA Atelier cada patrón se prueba en tela de ensayo antes de cortar la tela final.",
+    "imagen": "recursos/imagenes/articulos/ART-003.svg",
+    "fuente": ""
+  },
+  {
+    "id": "ART-004",
+    "titulo": "Boceto digital y prueba virtual",
+    "autor": "Redacción VÉSPERA Atelier",
+    "fecha": "2026-06-20",
+    "categoria": "Tecnología",
+    "resumen": "Cómo la tecnología ayuda a decidir antes de cortar la tela.",
+    "cuerpo": "Los bocetos digitales permiten comparar siluetas y colores en minutos. No sustituyen la prueba presencial, pero reducen las dudas y acortan las primeras reuniones.\n\nNuestro configurador usa la misma lógica: cada cambio actualiza el boceto y la cotización.",
+    "imagen": "recursos/imagenes/articulos/ART-004.svg",
+    "fuente": ""
+  },
+  {
+    "id": "ART-005",
+    "titulo": "Moda lenta: menos piezas, más tiempo",
+    "autor": "Lucía Ferrer",
+    "fecha": "2026-05-08",
+    "categoria": "Sostenibilidad",
+    "resumen": "Confeccionar sobre pedido evita el excedente y alarga la vida de la prenda.",
+    "cuerpo": "Producir solo lo que se encarga reduce el desperdicio de tela y de tiempo. También cambia la relación con la ropa: una prenda hecha a medida se cuida y se usa más veces.\n\nAdemás, los retazos de cada confección se reutilizan en aplicaciones y complementos.",
+    "imagen": "recursos/imagenes/articulos/ART-005.svg",
+    "fuente": ""
+  },
+  {
+    "id": "ART-006",
+    "titulo": "Bordados mexicanos en la alta costura",
+    "autor": "Isabel Rivas",
+    "fecha": "2026-04-11",
+    "categoria": "Moda mexicana",
+    "resumen": "Flores, colores y puntadas tradicionales en prendas de gala y de XV años.",
+    "cuerpo": "La artesanía mexicana ofrece un vocabulario de formas y colores que se adapta bien a la alta costura. Flores, aves y grecas pueden bordarse sobre seda, encaje o tul.\n\nLa colección Herencia en Flor reinterpreta estas referencias con una paleta contemporánea. Las piezas son originales; no copian diseños de comunidades artesanas.",
+    "imagen": "recursos/imagenes/articulos/ART-006.svg",
+    "fuente": ""
+  }
+]

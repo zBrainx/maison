@@ -1,0 +1,20 @@
+[
+  {
+    "id": "CLI-001",
+    "nombre": "Valeria Montes Ruiz",
+    "correo": "valeria.montes@ejemplo.com",
+    "telefono": "4430000001"
+  },
+  {
+    "id": "CLI-002",
+    "nombre": "Andrés Beltrán Ochoa",
+    "correo": "andres.beltran@ejemplo.com",
+    "telefono": ""
+  },
+  {
+    "id": "CLI-003",
+    "nombre": "Camila Duarte Lozano",
+    "correo": "camila.duarte@ejemplo.com",
+    "telefono": "4430000003"
+  }
+]

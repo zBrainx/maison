@@ -1,0 +1,185 @@
+[
+  {
+    "codigo": "MX",
+    "nombre": "México",
+    "monedas": [
+      "MXN"
+    ]
+  },
+  {
+    "codigo": "US",
+    "nombre": "Estados Unidos",
+    "monedas": [
+      "USD"
+    ]
+  },
+  {
+    "codigo": "CA",
+    "nombre": "Canadá",
+    "monedas": [
+      "CAD"
+    ]
+  },
+  {
+    "codigo": "ES",
+    "nombre": "España",
+    "monedas": [
+      "EUR"
+    ]
+  },
+  {
+    "codigo": "FR",
+    "nombre": "Francia",
+    "monedas": [
+      "EUR"
+    ]
+  },
+  {
+    "codigo": "DE",
+    "nombre": "Alemania",
+    "monedas": [
+      "EUR"
+    ]
+  },
+  {
+    "codigo": "IT",
+    "nombre": "Italia",
+    "monedas": [
+      "EUR"
+    ]
+  },
+  {
+    "codigo": "PT",
+    "nombre": "Portugal",
+    "monedas": [
+      "EUR"
+    ]
+  },
+  {
+    "codigo": "NL",
+    "nombre": "Países Bajos",
+    "monedas": [
+      "EUR"
+    ]
+  },
+  {
+    "codigo": "BE",
+    "nombre": "Bélgica",
+    "monedas": [
+      "EUR"
+    ]
+  },
+  {
+    "codigo": "IE",
+    "nombre": "Irlanda",
+    "monedas": [
+      "EUR"
+    ]
+  },
+  {
+    "codigo": "GB",
+    "nombre": "Reino Unido",
+    "monedas": [
+      "GBP"
+    ]
+  },
+  {
+    "codigo": "CO",
+    "nombre": "Colombia",
+    "monedas": [
+      "COP"
+    ]
+  },
+  {
+    "codigo": "AR",
+    "nombre": "Argentina",
+    "monedas": [
+      "ARS"
+    ]
+  },
+  {
+    "codigo": "CL",
+    "nombre": "Chile",
+    "monedas": [
+      "CLP"
+    ]
+  },
+  {
+    "codigo": "PE",
+    "nombre": "Perú",
+    "monedas": [
+      "PEN"
+    ]
+  },
+  {
+    "codigo": "BR",
+    "nombre": "Brasil",
+    "monedas": [
+      "BRL"
+    ]
+  },
+  {
+    "codigo": "EC",
+    "nombre": "Ecuador",
+    "monedas": [
+      "USD"
+    ]
+  },
+  {
+    "codigo": "SV",
+    "nombre": "El Salvador",
+    "monedas": [
+      "USD"
+    ]
+  },
+  {
+    "codigo": "PA",
+    "nombre": "Panamá",
+    "monedas": [
+      "PAB",
+      "USD"
+    ]
+  },
+  {
+    "codigo": "GT",
+    "nombre": "Guatemala",
+    "monedas": [
+      "GTQ"
+    ]
+  },
+  {
+    "codigo": "CR",
+    "nombre": "Costa Rica",
+    "monedas": [
+      "CRC"
+    ]
+  },
+  {
+    "codigo": "JP",
+    "nombre": "Japón",
+    "monedas": [
+      "JPY"
+    ]
+  },
+  {
+    "codigo": "CN",
+    "nombre": "China",
+    "monedas": [
+      "CNY"
+    ]
+  },
+  {
+    "codigo": "AU",
+    "nombre": "Australia",
+    "monedas": [
+      "AUD"
+    ]
+  },
+  {
+    "codigo": "CH",
+    "nombre": "Suiza",
+    "monedas": [
+      "CHF"
+    ]
+  }
+]

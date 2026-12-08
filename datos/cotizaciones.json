@@ -1,0 +1,52 @@
+[
+  {
+    "id": "COT-001",
+    "configuracion": {
+      "id": "CFG-001",
+      "prendaId": null,
+      "tipo": "XV",
+      "silueta": "Princesa",
+      "tejido": "Tul bordado",
+      "color": "rosa",
+      "escote": "Corazón",
+      "mangas": "Sin mangas",
+      "detalles": [
+        "Cristales",
+        "Tiara"
+      ],
+      "confeccion": "A medida",
+      "medidas": {
+        "busto": 88,
+        "cintura": 68,
+        "cadera": 94,
+        "estatura": 165
+      }
+    },
+    "desglose": [
+      {
+        "concepto": "Base XV",
+        "importe": 18000
+      },
+      {
+        "concepto": "Tejido: Tul bordado",
+        "importe": 4500
+      },
+      {
+        "concepto": "Cristales",
+        "importe": 4500
+      },
+      {
+        "concepto": "Tiara",
+        "importe": 1800
+      },
+      {
+        "concepto": "Confección a medida",
+        "importe": 5000
+      }
+    ],
+    "totalMXN": 33800,
+    "fecha": "2026-11-03",
+    "clienteId": "CLI-001",
+    "conversion": null
+  }
+]

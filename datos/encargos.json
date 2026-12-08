@@ -1,0 +1,19 @@
+[
+  {
+    "id": "ENC-001",
+    "clienteId": "CLI-001",
+    "cotizacionId": "COT-001",
+    "fechaEstimada": "2027-02-20",
+    "etapasCompletadas": 2,
+    "historial": [
+      {
+        "etapa": "Consulta",
+        "fecha": "2026-11-10"
+      },
+      {
+        "etapa": "Aprobación",
+        "fecha": "2026-11-17"
+      }
+    ]
+  }
+]

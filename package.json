@@ -1,0 +1,9 @@
+{
+  "name": "maison-elegance",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "semillas": "node herramientas/generar-semillas.mjs",
+    "test": "node --test"
+  }
+}

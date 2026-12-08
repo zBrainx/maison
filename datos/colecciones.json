@@ -1,0 +1,68 @@
+[
+  {
+    "id": "COL-001",
+    "nombre": "Noche de Obsidiana",
+    "division": "Gala",
+    "temporada": "Otoño-Invierno",
+    "anio": 2025,
+    "inspiracion": "La elegancia de la noche en tonos profundos.",
+    "descripcion": "Vestidos y trajes de noche en satén, seda y organza, con siluetas que se mueven bajo la luz de los candiles.",
+    "imagen": "recursos/imagenes/colecciones/COL-001.svg",
+    "activo": true
+  },
+  {
+    "id": "COL-002",
+    "nombre": "Alfombra de Estrellas",
+    "division": "Gala",
+    "temporada": "Primavera-Verano",
+    "anio": 2026,
+    "inspiracion": "El brillo de una noche de estreno.",
+    "descripcion": "Prendas pensadas para alfombras rojas y recepciones: color, brillo y estructura limpia.",
+    "imagen": "recursos/imagenes/colecciones/COL-002.svg",
+    "activo": true
+  },
+  {
+    "id": "COL-003",
+    "nombre": "Seda y Encaje",
+    "division": "Novia",
+    "temporada": "Otoño-Invierno",
+    "anio": 2025,
+    "inspiracion": "Encajes y sedas de inspiración clásica.",
+    "descripcion": "Vestidos nupciales de líneas serenas para ceremonia religiosa y civil.",
+    "imagen": "recursos/imagenes/colecciones/COL-003.svg",
+    "activo": true
+  },
+  {
+    "id": "COL-004",
+    "nombre": "Jardín de Marfil",
+    "division": "Novia",
+    "temporada": "Primavera-Verano",
+    "anio": 2026,
+    "inspiracion": "Un jardín blanco al amanecer.",
+    "descripcion": "Organza, tul bordado y colas largas para ceremonias y recepciones al aire libre.",
+    "imagen": "recursos/imagenes/colecciones/COL-004.svg",
+    "activo": true
+  },
+  {
+    "id": "COL-005",
+    "nombre": "Reino de Cristal",
+    "division": "XV",
+    "temporada": "Otoño-Invierno",
+    "anio": 2025,
+    "inspiracion": "Cuentos de realeza y cielo nocturno.",
+    "descripcion": "Vestidos de XV años con volumen, cristales y complementos de corte real.",
+    "imagen": "recursos/imagenes/colecciones/COL-005.svg",
+    "activo": true
+  },
+  {
+    "id": "COL-006",
+    "nombre": "Herencia en Flor",
+    "division": "XV",
+    "temporada": "Primavera-Verano",
+    "anio": 2026,
+    "inspiracion": "Flores, tradición y color.",
+    "descripcion": "Vestidos de XV años con aplicaciones florales y referencias a la artesanía mexicana.",
+    "imagen": "recursos/imagenes/colecciones/COL-006.svg",
+    "activo": true
+  }
+]

@@ -1,0 +1,663 @@
+[
+  {
+    "id": "HC-001",
+    "nombre": "Obsidiana",
+    "division": "Gala",
+    "categoria": "Noche",
+    "coleccionId": "COL-001",
+    "descripcion": "Obsidiana: noche en satén de color negro, de silueta sirena. Pensado para ocasiones especiales. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "Reflejos de vidrio volcánico bajo luz de candil.",
+    "material": "Satén",
+    "color": "negro",
+    "silueta": "Sirena",
+    "precioBase": 24500,
+    "imagenes": [
+      "recursos/imagenes/prendas/HC-001-1.svg",
+      "recursos/imagenes/prendas/HC-001-2.svg"
+    ],
+    "disponibilidad": "Sobre pedido",
+    "activo": true
+  },
+  {
+    "id": "HC-002",
+    "nombre": "Borgoña Imperial",
+    "division": "Gala",
+    "categoria": "Gala",
+    "coleccionId": "COL-001",
+    "descripcion": "Borgoña Imperial: gala en seda de color borgoña, de silueta línea a. Pensado para ocasiones especiales. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "Los terciopelos de los salones de ópera.",
+    "material": "Seda",
+    "color": "borgoña",
+    "silueta": "Línea A",
+    "precioBase": 28900,
+    "imagenes": [
+      "recursos/imagenes/prendas/HC-002-1.svg",
+      "recursos/imagenes/prendas/HC-002-2.svg"
+    ],
+    "disponibilidad": "Sobre pedido",
+    "activo": true
+  },
+  {
+    "id": "HC-003",
+    "nombre": "Esmeralda Nocturna",
+    "division": "Gala",
+    "categoria": "Noche",
+    "coleccionId": "COL-001",
+    "descripcion": "Esmeralda Nocturna: noche en organza de color esmeralda, de silueta princesa. Pensado para ocasiones especiales. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "Un invernadero iluminado de noche.",
+    "material": "Organza",
+    "color": "esmeralda",
+    "silueta": "Princesa",
+    "precioBase": 31200,
+    "imagenes": [
+      "recursos/imagenes/prendas/HC-003-1.svg",
+      "recursos/imagenes/prendas/HC-003-2.svg"
+    ],
+    "disponibilidad": "Sobre pedido",
+    "activo": true
+  },
+  {
+    "id": "HC-004",
+    "nombre": "Smoking Dorado",
+    "division": "Gala",
+    "categoria": "Traje",
+    "coleccionId": "COL-001",
+    "descripcion": "Smoking Dorado: traje en satén de color negro, de silueta recta. Pensado para ocasiones especiales. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "Sastrería masculina reinterpretada.",
+    "material": "Satén",
+    "color": "negro",
+    "silueta": "Recta",
+    "precioBase": 21500,
+    "imagenes": [
+      "recursos/imagenes/prendas/HC-004-1.svg",
+      "recursos/imagenes/prendas/HC-004-2.svg"
+    ],
+    "disponibilidad": "Disponible",
+    "activo": true
+  },
+  {
+    "id": "HC-005",
+    "nombre": "Azul Real",
+    "division": "Gala",
+    "categoria": "Alfombra roja",
+    "coleccionId": "COL-002",
+    "descripcion": "Azul Real: alfombra roja en seda de color azul royal, de silueta sirena. Pensado para ocasiones especiales. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "El destello de las cámaras en un estreno.",
+    "material": "Seda",
+    "color": "azul royal",
+    "silueta": "Sirena",
+    "precioBase": 38500,
+    "imagenes": [
+      "recursos/imagenes/prendas/HC-005-1.svg",
+      "recursos/imagenes/prendas/HC-005-2.svg"
+    ],
+    "disponibilidad": "Sobre pedido",
+    "activo": true
+  },
+  {
+    "id": "HC-006",
+    "nombre": "Estelar",
+    "division": "Gala",
+    "categoria": "Gala",
+    "coleccionId": "COL-002",
+    "descripcion": "Estelar: gala en tul bordado de color champagne, de silueta línea a. Pensado para ocasiones especiales. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "Constelaciones bordadas a mano sobre tul.",
+    "material": "Tul bordado",
+    "color": "champagne",
+    "silueta": "Línea A",
+    "precioBase": 34900,
+    "imagenes": [
+      "recursos/imagenes/prendas/HC-006-1.svg",
+      "recursos/imagenes/prendas/HC-006-2.svg"
+    ],
+    "disponibilidad": "Sobre pedido",
+    "activo": true
+  },
+  {
+    "id": "HC-007",
+    "nombre": "Aurora",
+    "division": "Gala",
+    "categoria": "Cóctel",
+    "coleccionId": "COL-002",
+    "descripcion": "Aurora: cóctel en satén de color rosa, de silueta línea a. Pensado para ocasiones especiales. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "La primera luz sobre un salón de baile.",
+    "material": "Satén",
+    "color": "rosa",
+    "silueta": "Línea A",
+    "precioBase": 16800,
+    "imagenes": [
+      "recursos/imagenes/prendas/HC-007-1.svg",
+      "recursos/imagenes/prendas/HC-007-2.svg"
+    ],
+    "disponibilidad": "Disponible",
+    "activo": true
+  },
+  {
+    "id": "HC-008",
+    "nombre": "Marfil Entallado",
+    "division": "Gala",
+    "categoria": "Traje",
+    "coleccionId": "COL-002",
+    "descripcion": "Marfil Entallado: traje en seda de color marfil, de silueta entallada. Pensado para ocasiones especiales. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "Líneas limpias de un atelier minimalista.",
+    "material": "Seda",
+    "color": "marfil",
+    "silueta": "Entallada",
+    "precioBase": 23900,
+    "imagenes": [
+      "recursos/imagenes/prendas/HC-008-1.svg",
+      "recursos/imagenes/prendas/HC-008-2.svg"
+    ],
+    "disponibilidad": "Disponible",
+    "activo": true
+  },
+  {
+    "id": "BR-001",
+    "nombre": "Aurelia",
+    "division": "Novia",
+    "categoria": "Ceremonia",
+    "coleccionId": "COL-003",
+    "descripcion": "Aurelia: ceremonia en encaje de color marfil, de silueta princesa. Diseñado para una ceremonia inolvidable. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "Capillas barrocas y encaje de bolillos.",
+    "material": "Encaje",
+    "color": "marfil",
+    "silueta": "Princesa",
+    "precioBase": 62000,
+    "imagenes": [
+      "recursos/imagenes/prendas/BR-001-1.svg",
+      "recursos/imagenes/prendas/BR-001-2.svg"
+    ],
+    "disponibilidad": "Sobre pedido",
+    "activo": true,
+    "tipoCola": "Catedral",
+    "escote": "Corazón",
+    "complementos": [
+      "Velo",
+      "Capa",
+      "Bordado"
+    ]
+  },
+  {
+    "id": "BR-002",
+    "nombre": "Celeste",
+    "division": "Novia",
+    "categoria": "Ceremonia",
+    "coleccionId": "COL-003",
+    "descripcion": "Celeste: ceremonia en organza de color marfil, de silueta línea a. Diseñado para una ceremonia inolvidable. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "Un cielo despejado en una boda al amanecer.",
+    "material": "Organza",
+    "color": "marfil",
+    "silueta": "Línea A",
+    "precioBase": 54000,
+    "imagenes": [
+      "recursos/imagenes/prendas/BR-002-1.svg",
+      "recursos/imagenes/prendas/BR-002-2.svg"
+    ],
+    "disponibilidad": "Sobre pedido",
+    "activo": true,
+    "tipoCola": "Capilla",
+    "escote": "V",
+    "complementos": [
+      "Velo",
+      "Cristales"
+    ]
+  },
+  {
+    "id": "BR-003",
+    "nombre": "Isabella",
+    "division": "Novia",
+    "categoria": "Ceremonia",
+    "coleccionId": "COL-004",
+    "descripcion": "Isabella: ceremonia en tul bordado de color champagne, de silueta sirena. Diseñado para una ceremonia inolvidable. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "Joyería antigua convertida en bordado.",
+    "material": "Tul bordado",
+    "color": "champagne",
+    "silueta": "Sirena",
+    "precioBase": 68500,
+    "imagenes": [
+      "recursos/imagenes/prendas/BR-003-1.svg",
+      "recursos/imagenes/prendas/BR-003-2.svg"
+    ],
+    "disponibilidad": "Sobre pedido",
+    "activo": true,
+    "tipoCola": "Capilla",
+    "escote": "Corazón",
+    "complementos": [
+      "Velo",
+      "Capa",
+      "Cristales"
+    ]
+  },
+  {
+    "id": "BR-004",
+    "nombre": "Lorena",
+    "division": "Novia",
+    "categoria": "Civil",
+    "coleccionId": "COL-003",
+    "descripcion": "Lorena: civil en satén de color marfil, de silueta línea a. Diseñado para una ceremonia inolvidable. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "Una ceremonia sencilla en un juzgado antiguo.",
+    "material": "Satén",
+    "color": "marfil",
+    "silueta": "Línea A",
+    "precioBase": 38500,
+    "imagenes": [
+      "recursos/imagenes/prendas/BR-004-1.svg",
+      "recursos/imagenes/prendas/BR-004-2.svg"
+    ],
+    "disponibilidad": "Disponible",
+    "activo": true,
+    "tipoCola": "Sin cola",
+    "escote": "Redondo",
+    "complementos": [
+      "Velo"
+    ]
+  },
+  {
+    "id": "BR-005",
+    "nombre": "Mariana",
+    "division": "Novia",
+    "categoria": "Civil",
+    "coleccionId": "COL-003",
+    "descripcion": "Mariana: civil en seda de color champagne, de silueta sirena. Diseñado para una ceremonia inolvidable. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "La serenidad de una tarde de otoño.",
+    "material": "Seda",
+    "color": "champagne",
+    "silueta": "Sirena",
+    "precioBase": 41200,
+    "imagenes": [
+      "recursos/imagenes/prendas/BR-005-1.svg",
+      "recursos/imagenes/prendas/BR-005-2.svg"
+    ],
+    "disponibilidad": "Sobre pedido",
+    "activo": true,
+    "tipoCola": "Sin cola",
+    "escote": "V",
+    "complementos": [
+      "Capa",
+      "Bordado"
+    ]
+  },
+  {
+    "id": "BR-006",
+    "nombre": "Valentina",
+    "division": "Novia",
+    "categoria": "Recepción",
+    "coleccionId": "COL-004",
+    "descripcion": "Valentina: recepción en satén de color rosa, de silueta línea a. Diseñado para una ceremonia inolvidable. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "Brindis y vals bajo luces cálidas.",
+    "material": "Satén",
+    "color": "rosa",
+    "silueta": "Línea A",
+    "precioBase": 36800,
+    "imagenes": [
+      "recursos/imagenes/prendas/BR-006-1.svg",
+      "recursos/imagenes/prendas/BR-006-2.svg"
+    ],
+    "disponibilidad": "Disponible",
+    "activo": true,
+    "tipoCola": "Barrida",
+    "escote": "Redondo",
+    "complementos": [
+      "Capa",
+      "Cristales"
+    ]
+  },
+  {
+    "id": "BR-007",
+    "nombre": "Gabriela",
+    "division": "Novia",
+    "categoria": "Recepción",
+    "coleccionId": "COL-004",
+    "descripcion": "Gabriela: recepción en encaje de color marfil, de silueta sirena. Diseñado para una ceremonia inolvidable. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "Encaje que sigue el ritmo del baile.",
+    "material": "Encaje",
+    "color": "marfil",
+    "silueta": "Sirena",
+    "precioBase": 47500,
+    "imagenes": [
+      "recursos/imagenes/prendas/BR-007-1.svg",
+      "recursos/imagenes/prendas/BR-007-2.svg"
+    ],
+    "disponibilidad": "Sobre pedido",
+    "activo": true,
+    "tipoCola": "Barrida",
+    "escote": "Corazón",
+    "complementos": [
+      "Capa",
+      "Bordado"
+    ]
+  },
+  {
+    "id": "BR-008",
+    "nombre": "Renata",
+    "division": "Novia",
+    "categoria": "Ceremonia",
+    "coleccionId": "COL-004",
+    "descripcion": "Renata: ceremonia en organza de color marfil, de silueta princesa. Diseñado para una ceremonia inolvidable. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "Volumen de nube y precisión de relojero.",
+    "material": "Organza",
+    "color": "marfil",
+    "silueta": "Princesa",
+    "precioBase": 59800,
+    "imagenes": [
+      "recursos/imagenes/prendas/BR-008-1.svg",
+      "recursos/imagenes/prendas/BR-008-2.svg"
+    ],
+    "disponibilidad": "Sobre pedido",
+    "activo": true,
+    "tipoCola": "Catedral",
+    "escote": "V",
+    "complementos": [
+      "Velo",
+      "Capa",
+      "Cristales"
+    ]
+  },
+  {
+    "id": "XV-001",
+    "nombre": "Corona de Rosa",
+    "division": "XV",
+    "categoria": "Vestido de XV años",
+    "coleccionId": "COL-005",
+    "descripcion": "Corona de Rosa: royal princess en tul bordado de color rosa, de silueta princesa. Creado para la fiesta de quince años. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "Cortes europeos del siglo XVIII.",
+    "material": "Tul bordado",
+    "color": "rosa",
+    "silueta": "Princesa",
+    "precioBase": 46800,
+    "imagenes": [
+      "recursos/imagenes/prendas/XV-001-1.svg",
+      "recursos/imagenes/prendas/XV-001-2.svg"
+    ],
+    "disponibilidad": "Sobre pedido",
+    "activo": true,
+    "tematica": "Royal Princess",
+    "complementos": [
+      "Tiara",
+      "Capa",
+      "Cristales",
+      "Sobrefalda"
+    ],
+    "mangasDesmontables": true
+  },
+  {
+    "id": "XV-002",
+    "nombre": "Reina de Marfil",
+    "division": "XV",
+    "categoria": "Vestido de XV años",
+    "coleccionId": "COL-005",
+    "descripcion": "Reina de Marfil: royal princess en satén de color marfil, de silueta princesa. Creado para la fiesta de quince años. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "Salones de baile y escaleras de mármol.",
+    "material": "Satén",
+    "color": "marfil",
+    "silueta": "Princesa",
+    "precioBase": 44200,
+    "imagenes": [
+      "recursos/imagenes/prendas/XV-002-1.svg",
+      "recursos/imagenes/prendas/XV-002-2.svg"
+    ],
+    "disponibilidad": "Sobre pedido",
+    "activo": true,
+    "tematica": "Royal Princess",
+    "complementos": [
+      "Tiara",
+      "Sobrefalda",
+      "Cristales"
+    ],
+    "mangasDesmontables": false
+  },
+  {
+    "id": "XV-003",
+    "nombre": "Vía Láctea",
+    "division": "XV",
+    "categoria": "Vestido de XV años",
+    "coleccionId": "COL-005",
+    "descripcion": "Vía Láctea: celestial dreams en tul bordado de color azul royal, de silueta línea a. Creado para la fiesta de quince años. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "Un cielo nocturno con cristales como estrellas.",
+    "material": "Tul bordado",
+    "color": "azul royal",
+    "silueta": "Línea A",
+    "precioBase": 41500,
+    "imagenes": [
+      "recursos/imagenes/prendas/XV-003-1.svg",
+      "recursos/imagenes/prendas/XV-003-2.svg"
+    ],
+    "disponibilidad": "Sobre pedido",
+    "activo": true,
+    "tematica": "Celestial Dreams",
+    "complementos": [
+      "Capa",
+      "Cristales",
+      "Tiara"
+    ],
+    "mangasDesmontables": false
+  },
+  {
+    "id": "XV-004",
+    "nombre": "Luna Nueva",
+    "division": "XV",
+    "categoria": "Vestido de XV años",
+    "coleccionId": "COL-005",
+    "descripcion": "Luna Nueva: celestial dreams en organza de color champagne, de silueta princesa. Creado para la fiesta de quince años. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "La luz tenue de una noche despejada.",
+    "material": "Organza",
+    "color": "champagne",
+    "silueta": "Princesa",
+    "precioBase": 39800,
+    "imagenes": [
+      "recursos/imagenes/prendas/XV-004-1.svg",
+      "recursos/imagenes/prendas/XV-004-2.svg"
+    ],
+    "disponibilidad": "Disponible",
+    "activo": true,
+    "tematica": "Celestial Dreams",
+    "complementos": [
+      "Capa",
+      "Sobrefalda"
+    ],
+    "mangasDesmontables": true
+  },
+  {
+    "id": "XV-005",
+    "nombre": "Línea Moderna",
+    "division": "XV",
+    "categoria": "Vestido de XV años",
+    "coleccionId": "COL-005",
+    "descripcion": "Línea Moderna: modern elegance en seda de color negro, de silueta sirena. Creado para la fiesta de quince años. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "Arquitectura contemporánea y líneas rectas.",
+    "material": "Seda",
+    "color": "negro",
+    "silueta": "Sirena",
+    "precioBase": 36500,
+    "imagenes": [
+      "recursos/imagenes/prendas/XV-005-1.svg",
+      "recursos/imagenes/prendas/XV-005-2.svg"
+    ],
+    "disponibilidad": "Sobre pedido",
+    "activo": true,
+    "tematica": "Modern Elegance",
+    "complementos": [
+      "Capa",
+      "Bordado"
+    ],
+    "mangasDesmontables": false
+  },
+  {
+    "id": "XV-006",
+    "nombre": "Perla Urbana",
+    "division": "XV",
+    "categoria": "Vestido de XV años",
+    "coleccionId": "COL-005",
+    "descripcion": "Perla Urbana: modern elegance en satén de color champagne, de silueta línea a. Creado para la fiesta de quince años. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "El brillo discreto de una perla.",
+    "material": "Satén",
+    "color": "champagne",
+    "silueta": "Línea A",
+    "precioBase": 33900,
+    "imagenes": [
+      "recursos/imagenes/prendas/XV-006-1.svg",
+      "recursos/imagenes/prendas/XV-006-2.svg"
+    ],
+    "disponibilidad": "Disponible",
+    "activo": true,
+    "tematica": "Modern Elegance",
+    "complementos": [
+      "Capa",
+      "Sobrefalda"
+    ],
+    "mangasDesmontables": false
+  },
+  {
+    "id": "XV-007",
+    "nombre": "Jardín Secreto",
+    "division": "XV",
+    "categoria": "Vestido de XV años",
+    "coleccionId": "COL-006",
+    "descripcion": "Jardín Secreto: enchanted garden en organza de color esmeralda, de silueta línea a. Creado para la fiesta de quince años. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "Un jardín escondido al caer la tarde.",
+    "material": "Organza",
+    "color": "esmeralda",
+    "silueta": "Línea A",
+    "precioBase": 42800,
+    "imagenes": [
+      "recursos/imagenes/prendas/XV-007-1.svg",
+      "recursos/imagenes/prendas/XV-007-2.svg"
+    ],
+    "disponibilidad": "Sobre pedido",
+    "activo": true,
+    "tematica": "Enchanted Garden",
+    "complementos": [
+      "Capa",
+      "Bordado",
+      "Sobrefalda"
+    ],
+    "mangasDesmontables": false
+  },
+  {
+    "id": "XV-008",
+    "nombre": "Flor de Cerezo",
+    "division": "XV",
+    "categoria": "Vestido de XV años",
+    "coleccionId": "COL-006",
+    "descripcion": "Flor de Cerezo: enchanted garden en tul bordado de color rosa, de silueta princesa. Creado para la fiesta de quince años. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "Pétalos aplicados uno a uno.",
+    "material": "Tul bordado",
+    "color": "rosa",
+    "silueta": "Princesa",
+    "precioBase": 45600,
+    "imagenes": [
+      "recursos/imagenes/prendas/XV-008-1.svg",
+      "recursos/imagenes/prendas/XV-008-2.svg"
+    ],
+    "disponibilidad": "Sobre pedido",
+    "activo": true,
+    "tematica": "Enchanted Garden",
+    "complementos": [
+      "Sobrefalda",
+      "Cristales",
+      "Tiara"
+    ],
+    "mangasDesmontables": true
+  },
+  {
+    "id": "XV-009",
+    "nombre": "Tehuana Imperial",
+    "division": "XV",
+    "categoria": "Vestido de XV años",
+    "coleccionId": "COL-006",
+    "descripcion": "Tehuana Imperial: herencia mexicana en encaje de color borgoña, de silueta línea a. Creado para la fiesta de quince años. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "Bordados tradicionales reinterpretados.",
+    "material": "Encaje",
+    "color": "borgoña",
+    "silueta": "Línea A",
+    "precioBase": 40200,
+    "imagenes": [
+      "recursos/imagenes/prendas/XV-009-1.svg",
+      "recursos/imagenes/prendas/XV-009-2.svg"
+    ],
+    "disponibilidad": "Sobre pedido",
+    "activo": true,
+    "tematica": "Herencia Mexicana",
+    "complementos": [
+      "Capa",
+      "Bordado"
+    ],
+    "mangasDesmontables": true
+  },
+  {
+    "id": "XV-010",
+    "nombre": "Alebrije",
+    "division": "XV",
+    "categoria": "Vestido de XV años",
+    "coleccionId": "COL-006",
+    "descripcion": "Alebrije: herencia mexicana en organza de color esmeralda, de silueta princesa. Creado para la fiesta de quince años. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "Los colores del arte popular.",
+    "material": "Organza",
+    "color": "esmeralda",
+    "silueta": "Princesa",
+    "precioBase": 43700,
+    "imagenes": [
+      "recursos/imagenes/prendas/XV-010-1.svg",
+      "recursos/imagenes/prendas/XV-010-2.svg"
+    ],
+    "disponibilidad": "Sobre pedido",
+    "activo": true,
+    "tematica": "Herencia Mexicana",
+    "complementos": [
+      "Sobrefalda",
+      "Bordado"
+    ],
+    "mangasDesmontables": false
+  },
+  {
+    "id": "XV-011",
+    "nombre": "Suspiro Romántico",
+    "division": "XV",
+    "categoria": "Vestido de XV años",
+    "coleccionId": "COL-006",
+    "descripcion": "Suspiro Romántico: romantic dreams en encaje de color rosa, de silueta sirena. Creado para la fiesta de quince años. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "Una carta de amor escrita en encaje.",
+    "material": "Encaje",
+    "color": "rosa",
+    "silueta": "Sirena",
+    "precioBase": 38900,
+    "imagenes": [
+      "recursos/imagenes/prendas/XV-011-1.svg",
+      "recursos/imagenes/prendas/XV-011-2.svg"
+    ],
+    "disponibilidad": "Disponible",
+    "activo": true,
+    "tematica": "Romantic Dreams",
+    "complementos": [
+      "Capa",
+      "Cristales"
+    ],
+    "mangasDesmontables": false
+  },
+  {
+    "id": "XV-012",
+    "nombre": "Bruma de Peonía",
+    "division": "XV",
+    "categoria": "Vestido de XV años",
+    "coleccionId": "COL-006",
+    "descripcion": "Bruma de Peonía: romantic dreams en tul bordado de color champagne, de silueta línea a. Creado para la fiesta de quince años. Confección sobre medidas con acabados a mano.",
+    "inspiracion": "Peonías vistas a través de la niebla.",
+    "material": "Tul bordado",
+    "color": "champagne",
+    "silueta": "Línea A",
+    "precioBase": 41200,
+    "imagenes": [
+      "recursos/imagenes/prendas/XV-012-1.svg",
+      "recursos/imagenes/prendas/XV-012-2.svg"
+    ],
+    "disponibilidad": "Sobre pedido",
+    "activo": true,
+    "tematica": "Romantic Dreams",
+    "complementos": [
+      "Capa",
+      "Sobrefalda",
+      "Tiara"
+    ],
+    "mangasDesmontables": true
+  }
+]

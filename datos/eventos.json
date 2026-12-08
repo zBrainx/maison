@@ -1,0 +1,80 @@
+[
+  {
+    "id": "EVT-001",
+    "titulo": "Desfile Noche de Obsidiana",
+    "fecha": "2025-10-18",
+    "lugar": "Casa Maison, Morelia",
+    "coleccionId": "COL-001",
+    "descripcion": "Presentación de la colección de gala de otoño en el salón principal.",
+    "imagenes": [
+      "recursos/imagenes/eventos/EVT-001-1.svg",
+      "recursos/imagenes/eventos/EVT-001-2.svg",
+      "recursos/imagenes/eventos/EVT-001-3.svg"
+    ],
+    "disenoIds": [
+      "HC-001",
+      "HC-002",
+      "HC-003",
+      "HC-004"
+    ]
+  },
+  {
+    "id": "EVT-002",
+    "titulo": "Alfombra de Estrellas",
+    "fecha": "2026-03-14",
+    "lugar": "Teatro Ficticio, Morelia",
+    "coleccionId": "COL-002",
+    "descripcion": "Una noche de estreno con la colección de primavera.",
+    "imagenes": [
+      "recursos/imagenes/eventos/EVT-002-1.svg",
+      "recursos/imagenes/eventos/EVT-002-2.svg",
+      "recursos/imagenes/eventos/EVT-002-3.svg"
+    ],
+    "disenoIds": [
+      "HC-005",
+      "HC-006",
+      "HC-007",
+      "HC-008"
+    ]
+  },
+  {
+    "id": "EVT-003",
+    "titulo": "Jardín de Marfil: pasarela nupcial",
+    "fecha": "2027-03-20",
+    "lugar": "Jardín Botánico Ficticio",
+    "coleccionId": "COL-004",
+    "descripcion": "Desfile al aire libre de la nueva colección nupcial.",
+    "imagenes": [
+      "recursos/imagenes/eventos/EVT-003-1.svg",
+      "recursos/imagenes/eventos/EVT-003-2.svg",
+      "recursos/imagenes/eventos/EVT-003-3.svg"
+    ],
+    "disenoIds": [
+      "BR-003",
+      "BR-006",
+      "BR-007",
+      "BR-008"
+    ]
+  },
+  {
+    "id": "EVT-004",
+    "titulo": "Herencia en Flor",
+    "fecha": "2027-06-05",
+    "lugar": "Casa Maison, Morelia",
+    "coleccionId": "COL-006",
+    "descripcion": "Presentación de la colección de XV años de primavera.",
+    "imagenes": [
+      "recursos/imagenes/eventos/EVT-004-1.svg",
+      "recursos/imagenes/eventos/EVT-004-2.svg",
+      "recursos/imagenes/eventos/EVT-004-3.svg"
+    ],
+    "disenoIds": [
+      "XV-007",
+      "XV-008",
+      "XV-009",
+      "XV-010",
+      "XV-011",
+      "XV-012"
+    ]
+  }
+]

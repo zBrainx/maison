@@ -1,0 +1,49 @@
+@media (max-width: 820px) {
+  .encabezado { padding: .5rem .85rem; gap: .6rem; }
+  .btn-menu { display: inline-block; }
+  .marca-nombre { font-size: 1.25rem; }
+  .encabezado .btn { padding: .4rem .7rem; min-height: 2.25rem; }
+
+  .cuerpo { grid-template-columns: minmax(0, 1fr); }
+
+  /* Menú plegable: cubre el panel mientras está abierto */
+  .menu-lateral { display: none; position: absolute; inset: 0; z-index: 20; border-right: 0; }
+  .menu-lateral.abierto { display: block; }
+
+  .barra-estado { flex-direction: column; gap: 0; }
+}
+
+@media (max-width: 820px) {
+  .ficha-grid { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+  .hero img { height: 13rem; }
+  .btn-favoritos { padding: .45rem .7rem; }
+  .detalles { grid-template-columns: 1fr; gap: 0; }
+  .detalles dd { margin-bottom: .5rem; }
+}
+
+@media (max-width: 820px) {
+  .panel-cabecera .btn { width: 100%; }
+  .form-rejilla { grid-template-columns: minmax(0, 1fr); }
+  .form-admin { padding: .85rem; }
+  .modal-acciones .btn { flex: 1 1 100%; }
+}
+
+@media (max-width: 820px) {
+  .atelier-grid { grid-template-columns: minmax(0, 1fr); }
+  .atelier-preview { position: static; }
+  .opciones { grid-template-columns: minmax(0, 1fr); }
+  .pasos { gap: .3rem; }
+  .paso-boton { padding: .4rem .6rem; font-size: .9rem; }
+  .paso-nav .btn { flex: 1; }
+}
+
+@media (max-width: 820px) {
+  .calendario li { grid-template-columns: minmax(0, 1fr); }
+  .galeria-controles .btn { flex: 1; }
+}
+
+@media (max-width: 600px) {
+  .perfil-selector label { position: absolute; left: -9999px; }
+  .perfil-selector select { max-width: 9rem; }
+  .pestana { padding: .4rem .6rem; font-size: .9rem; }
+}
